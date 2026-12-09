@@ -1,0 +1,61 @@
+# 蟳光 · 海丝簪花小娘数字文创IP
+
+> 蟳埔簪花围 × 鲛人泣珠 —— 2026 海丝泉州数字文创大赛 · 赛道二（数字角色IP设计）参赛作品孵化仓。
+> 本仓归档「蟳光」IP 的全部创意资产与创作成果，作为后续持续进化的唯一底座。
+
+## 角色一句话
+
+**蟳光**：泉州蟳埔渔女习俗「簪花围」与《山海经》《搜神记》鲛人谱系相遇的产物——头戴花环即「行走的花园」，身负海丝记忆的鲛人小娘。
+
+## 创意源头
+
+1. **蟳埔簪花围**：国家级非物质文化遗产，渔女以鲜花围髻，是本角色的核心视觉基因。
+2. **蚵壳厝与海丝记忆**：宋元刺桐港「涨海声中万国商」，海上丝绸之路起点的在地记忆。
+3. **命名逻辑**：「蟳」取自蟳埔村；「光」取海面晨光与「海丝之光」双关。
+
+## 溯源故事（山海同衣）
+
+西晋永嘉年间，中原衣冠南渡入闽，把昆仑神话的记忆缝进了衣裳；而「闽在海中」的姑娘（《山海经·海内南经》原文），又把海洋的鲛绡与簪花戴上了头。完整谱系考证见 [docs/creative-archive.md](docs/creative-archive.md)。
+
+## 形象基准（已锁档）
+
+鲛人萌宠形象基准 = **统一版定妆图 + 新版三视图**（2026-12-09 锁档固化）。后续所有重绘、衍生图、表情包均在此基础上迭代，不再改动设定。
+
+| 资产 | 文件 |
+| --- | --- |
+| 定妆图 · 统一版（形象基准） | [assets/character-sheet-final.png](assets/character-sheet-final.png) |
+| 三视图 · 新版（形象基准） | [assets/turnaround-final.png](assets/turnaround-final.png) |
+| 鲛人萌宠概念图 · 定稿第五版 | [assets/mermaid-concept-v5-final.png](assets/mermaid-concept-v5-final.png) |
+| 昆仑山纹概念图 · 定稿（山海同衣） | [assets/kunlun-pattern-v2-final.png](assets/kunlun-pattern-v2-final.png) |
+| 蟳光概念图（三姿态） | [assets/concept-3poses.png](assets/concept-3poses.png) |
+| 交互场景图 | [assets/interactive-scene.png](assets/interactive-scene.png) |
+| 备选概念 · 泉声 / 桐舟 | [assets/alt-quansheng.png](assets/alt-quansheng.png) / [assets/alt-tongzhou.png](assets/alt-tongzhou.png) |
+| 早期版本（留档比对） | character-sheet-v1-old.png / turnaround-v1-old*.png / xunguang-turnaround-early.png / kunlun-pattern-v1.png |
+
+## 创作与合规口径
+
+- 创意、设定、互动设计由作者主导拍板，属**人主导创作**。
+- 仓内图片为 AI 生成示意稿，**仅定方向、不作参赛作品**；正式参赛稿须人工重绘，AI 辅助部分逐一标注。
+- 作品原创、未发表；参赛即视为版权由组委会与参赛者共同所有。
+- 版权：© 2026 谭伯漂（宗源）· 保留所有权利。未经许可不得复制、改编或商用。
+
+## 持续进化
+
+本仓是蟳光 IP 的进化底座，后续按以下方向持续迭代：
+
+- [ ] 正式定妆图与三视图人工重绘（表情按「治愈欢乐」口径调整）
+- [ ] 表情包第一辑
+- [ ] 交互场景与周边衍生
+- [ ] 参赛材料包整理
+
+每次进化以提交记录留痕，形象设定以锁档基准为准。
+
+## 目录结构
+
+```
+xunguang-ip/
+├── README.md            # 本说明
+├── docs/
+│   └── creative-archive.md  # 创意溯源档案（灵感谱系/溯源故事/决策时间线/合规口径）
+└── assets/              # 全部视觉资产（AI 示意稿 + 版本留档）
+```
