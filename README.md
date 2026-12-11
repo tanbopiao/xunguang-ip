@@ -63,3 +63,9 @@ xunguang-ip/
 │   └── creative-archive.md  # 创意溯源档案（灵感谱系/溯源故事/决策时间线/合规口径）
 └── assets/              # 全部视觉资产（AI 示意稿 + 版本留档）
 ```
+
+
+## Contact / 联系
+
+- Email: [195162494@qq.com](mailto:195162494@qq.com)
+- Website / 官网: [huodouai.com](https://www.huodouai.com)
