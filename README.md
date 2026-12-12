@@ -33,6 +33,8 @@
 | 表情包底稿 · 捧珠贴脸（示意稿） | [assets/expression-heart-draft1.png](assets/expression-heart-draft1.png) |
 | 表情包底稿 · 歪头思考（示意稿） | [assets/expression-think-draft1.png](assets/expression-think-draft1.png) |
 | 表情包底稿 · 抱珠打盹（示意稿） | [assets/expression-sleep-draft1.png](assets/expression-sleep-draft1.png) |
+| 表情包底稿 · 拉绡扬帆（示意稿） | [assets/expression-weave-draft1.png](assets/expression-weave-draft1.png) |
+| 表情包底稿 · 鱼吻吐珠泡（示意稿） | [assets/expression-bubble-draft1.png](assets/expression-bubble-draft1.png) |
 | 备选概念 · 泉声 / 桐舟 | [assets/alt-quansheng.png](assets/alt-quansheng.png) / [assets/alt-tongzhou.png](assets/alt-tongzhou.png) |
 | 早期版本（留档比对） | character-sheet-v1-old.png / turnaround-v1-old*.png / xunguang-turnaround-early.png / kunlun-pattern-v1.png |
 
@@ -48,7 +50,7 @@
 本仓是蟳光 IP 的进化底座，后续按以下方向持续迭代：
 
 - [ ] 正式定妆图与三视图人工重绘（表情按「治愈欢乐」口径调整）
-- [~] 表情包第一辑（2026-12-10 起底稿推进中：挥手打招呼／捧珠贴脸／歪头思考／抱珠打盹已入档）
+- [~] 表情包第一辑（2026-12-10 起底稿推进中：挥手打招呼／捧珠贴脸／歪头思考／抱珠打盹／拉绡扬帆／鱼吻吐珠泡已入档）
 - [ ] 交互场景与周边衍生
 - [ ] 参赛材料包整理
 
