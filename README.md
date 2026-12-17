@@ -44,6 +44,8 @@
 | 表情包底稿 · 害羞捂脸（示意稿） | [assets/expression-shy-draft1.png](assets/expression-shy-draft1.png) |
 | 表情包底稿 · 伸懒腰（示意稿） | [assets/expression-shenlanyao-draft1.png](assets/expression-shenlanyao-draft1.png) |
 | 表情包底稿 · 点赞（示意稿） | [assets/expression-dianzan-draft1.png](assets/expression-dianzan-draft1.png) |
+| 表情包底稿 · 摇摆跳舞（示意稿） | [assets/expression-yaibai-draft1.png](assets/expression-yaibai-draft1.png) |
+| 表情包底稿 · 捧珠许愿（示意稿） | [assets/expression-pengzhuxuyuan-draft1.png](assets/expression-pengzhuxuyuan-draft1.png) |
 | 备选概念 · 泉声 / 桐舟 | [assets/alt-quansheng.png](assets/alt-quansheng.png) / [assets/alt-tongzhou.png](assets/alt-tongzhou.png) |
 | 早期版本（留档比对） | character-sheet-v1-old.png / turnaround-v1-old*.png / xunguang-turnaround-early.png / kunlun-pattern-v1.png |
 
@@ -59,7 +61,7 @@
 本仓是蟳光 IP 的进化底座，后续按以下方向持续迭代：
 
 - [ ] 正式定妆图与三视图人工重绘（表情按「治愈欢乐」口径调整）
-- [~] 表情包第一辑（2026-12-10 起底稿推进中：挥手打招呼／捧珠贴脸／歪头思考／抱珠打盹／拉绡扬帆／鱼吻吐珠泡／睡眼惺忪刚醒／双手比心／捂嘴偷笑／拍手欢呼／比耶打卡／害羞捂脸／伸懒腰／点赞十四连已入档）
+- [~] 表情包第一辑（2026-12-10 起底稿推进中：挥手打招呼／捧珠贴脸／歪头思考／抱珠打盹／拉绡扬帆／鱼吻吐珠泡／睡眼惺忪刚醒／双手比心／捂嘴偷笑／拍手欢呼／比耶打卡／害羞捂脸／伸懒腰／点赞／摇摆跳舞／捧珠许愿十六连已入档）
 - [ ] 交互场景与周边衍生
 - [ ] 参赛材料包整理
 
